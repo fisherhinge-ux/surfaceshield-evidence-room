@@ -154,6 +154,18 @@ details p{margin:10px 0;font-size:15px}
 .sample{justify-content:space-between;margin:6px 0}
 .item{overflow-wrap:anywhere}
 }
+.byline{font-size:15px;margin-bottom:10px}
+footer{border-top:1px solid var(--line);margin-top:24px}
+footer h2{margin:8px 0 2px;color:var(--ink)}
+.direct{max-width:385px}
+.methods{display:flex;flex-wrap:wrap;align-items:center;gap:0 16px;margin-top:6px}
+.methods a,.contact{display:inline-flex;align-items:center;min-height:44px}
+.methods .primary{border-radius:8px;padding:0 14px}
+@media(max-width:900px){
+footer{flex-direction:column;text-align:center}
+.methods{justify-content:center}
+.byline{font-size:14px}
+}
 @media print{
 .sample{display:none}
 body,header{background:white;color:black}
